@@ -6,9 +6,9 @@ This project is meant to be a procedural simulation of an adventuring party and 
 
 Here you can find links to documentation pages for the project:
 
-- [Common](Common.md)
+- [Common](Common)
   - Documentation of concepts that are common to both Dungeons and Parties.
-- [Party](Party.md)
+- [Party](Party)
   - Documentation of Party-related concepts.
-- [Dungeon](Dungeon.md)
+- [Dungeon](Dungeon)
   - Documentation of Dungeon-related concepts.
