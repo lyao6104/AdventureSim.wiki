@@ -33,3 +33,8 @@ Inherits from Actor.
   - Characters should store a reference to their party.
 - exp
   - Upon gaining a certain amount of EXP, Characters will level up. This resets the EXP counter, and increases their stats and level, making them stronger and possibly unlocking more abilities.
+
+### Methods
+
+- PickUp()
+  - The Character picks up an item on the ground of the Room they are in.

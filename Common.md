@@ -35,3 +35,13 @@ The Actor class should handle both Characters and Enemies.
   - This Actor performs a basic attack on their target, doing damage if it hits.
 - UseAbility()
   - This Actor uses a random ability on their target.
+
+## Item
+
+### Properties
+
+- name
+  - Text representing the Item's name.
+- type
+  - Text representing what kind of Item it is.
+  - Will probably be text, not an enum because of how JSON works in Unity.

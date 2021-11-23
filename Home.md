@@ -4,7 +4,7 @@ This project is meant to be a procedural simulation of an adventuring party and 
 
 ## Project Documentation
 
-Here you can find links to documentation pages for the project:
+Here you can find links to documentation/planning pages for the project:
 
 - [Common](Common)
   - Documentation of concepts that are common to both Dungeons and Parties.
